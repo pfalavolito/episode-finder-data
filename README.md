@@ -15,5 +15,6 @@ new episode publishes, so the finder stays current on its own. The
 embed snippet installed on the website never changes; only these data
 files are refreshed.
 
-Served via GitHub Pages:
-https://pfalavolito.github.io/episode-finder-data/episodes-index.json
+Served over HTTPS from this repository (GitHub Pages is not enabled;
+the finder reads the files at these URLs):
+https://raw.githubusercontent.com/pfalavolito/episode-finder-data/main/episodes-index.json
