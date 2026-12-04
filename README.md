@@ -3,15 +3,17 @@
 Episode data for the **7 Minute Leadership Podcast Episode Finder** on
 [paulfalavolito.com](https://paulfalavolito.com).
 
-`episodes.json` is a plain JSON array with one entry per episode
-(fields: `n` episode number, `t` title, `d` date, `x` full script text,
-`u` Spreaker listen URL). The Episode Finder embed on the website
-fetches this file over HTTPS and searches it in the visitor's browser.
+The Episode Finder embed on the website fetches `episodes-index.json`,
+which lists the data part files (`episodes-part-1.json`,
+`episodes-part-2.json`, and so on). Each part is a plain JSON array with
+one entry per episode (fields: `n` episode number, `t` title, `d` date,
+`x` full script text, `u` Spreaker listen URL). The finder downloads
+every part and searches the combined list in the visitor's browser.
 
-The file is regenerated and pushed automatically every night after the
+The data is regenerated and pushed automatically every night after the
 new episode publishes, so the finder stays current on its own. The
-embed snippet installed on the website never changes; only this data
-file is refreshed.
+embed snippet installed on the website never changes; only these data
+files are refreshed.
 
 Served via GitHub Pages:
-https://pfalavolito.github.io/episode-finder-data/episodes.json
+https://pfalavolito.github.io/episode-finder-data/episodes-index.json
